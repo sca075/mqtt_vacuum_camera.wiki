@@ -1,6 +1,8 @@
-Welcome to the valetudo_vacuum_camera wiki!
+![logo_new](https://github.com/sca075/valetudo_vacuum_camera/assets/82227818/b1f5a523-7a20-4ddd-b345-84755920458c)
 
 This Camera purpose is to easily render to Home Assistant, the Valetudo Vacuums firmware maps.
+
+![Screenshot 2023-12-27 at 13 37 57](https://github.com/sca075/valetudo_vacuum_camera/assets/82227818/4f1f76ee-b507-4fde-b1bd-32e6980873cb)
 
 Table of contents:
 - [How the Camera Works.](https://github.com/sca075/valetudo_vacuum_camera/wiki/Basic-Concepts)
