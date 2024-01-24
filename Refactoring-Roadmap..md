@@ -1,5 +1,3 @@
-# Refactoring Roadmap
-
 ## Background
 I'm not a professional programmer, but I'm learning something new every day. The camera currently consumes significant resources, and the use of OpenCV could substantially reduce these resources by creating a new image. Refactoring aims to make the code more readable and efficient.
 
