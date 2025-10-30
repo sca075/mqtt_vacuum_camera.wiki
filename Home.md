@@ -1,4 +1,6 @@
-![logo_new](https://github.com/sca075/valetudo_vacuum_camera/assets/82227818/b1f5a523-7a20-4ddd-b345-84755920458c)
+<p align="center">
+  <img width="256" alt="logo@2x" src="https://github.com/sca075/mqtt_vacuum_camera/assets/82227818/0c623494-2844-4ed9-a246-0ad27f32503e">
+</p>
 
 This Camera purpose is to easily render to Home Assistant, the Valetudo Vacuums firmware maps.
 
